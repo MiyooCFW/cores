@@ -20,11 +20,11 @@
 2026-11-28 e24f131b freeintv_libretro.so.zip
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
 2026-11-27 2f8d5055 gambatte_libretro.so.zip
-2026-12-02 150ae805 gearboy_libretro.so.zip
-2026-12-02 e5dacc87 gearcoleco_libretro.so.zip
-2026-12-03 1ec0a025 geargrafx_libretro.so.zip
-2026-12-03 5bbba204 gearlynx_libretro.so.zip
-2026-12-02 21aa5eb8 gearsystem_libretro.so.zip
+2026-12-04 20397478 gearboy_libretro.so.zip
+2026-12-04 0a4e24b2 gearcoleco_libretro.so.zip
+2026-12-04 126c2c21 geargrafx_libretro.so.zip
+2026-12-04 6b4e8807 gearlynx_libretro.so.zip
+2026-12-04 84a93d46 gearsystem_libretro.so.zip
 2026-11-25 2d073ba4 genesis_plus_gx_libretro.so.zip
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
@@ -43,7 +43,7 @@
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
 2026-04-21 ccad96ed minivmac_libretro.so.zip
-2026-06-26 cdfaac2c mrboom_libretro.so.zip
+2026-12-04 186554cd mrboom_libretro.so.zip
 2026-07-23 f78890dc numero_libretro.so.zip
 2026-08-23 8117f5eb nxengine_libretro.so.zip
 2026-07-22 ae28836a o2em_libretro.so.zip
@@ -67,7 +67,7 @@
 2026-07-28 2d28f701 tamalibretro_libretro.so.zip
 2026-08-13 5d84bdca theodore_libretro.so.zip
 2026-10-11 5cc9bf10 tia_libretro.so.zip
-2026-10-13 09732c50 tyrquake_libretro.so.zip
+2026-12-04 881e6fa3 tyrquake_libretro.so.zip
 2026-08-24 97d60ebe uw8_libretro.so.zip
 2026-08-15 b22f6f5a vaporspec_libretro.so.zip
 2026-10-17 4a3fbdff vecx_libretro.so.zip
