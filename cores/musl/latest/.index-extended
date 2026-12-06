@@ -9,7 +9,7 @@
 2026-08-04 e1edfb93 cannonball_libretro.so.zip
 2026-10-31 6f160b8f cap32_libretro.so.zip
 2026-11-29 755cb487 chailove_libretro.so.zip
-2026-12-05 bfb12c59 clownmdemu_libretro.so.zip
+2026-12-06 c918a07c clownmdemu_libretro.so.zip
 2026-10-30 de9b2dc4 dice_libretro.so.zip
 2026-09-03 15cd25b0 dinothawr_libretro.so.zip
 2026-11-06 beabffd8 dosbox_pure_libretro.so.zip
@@ -21,10 +21,10 @@
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
 2026-11-27 2f8d5055 gambatte_libretro.so.zip
 2026-12-04 20397478 gearboy_libretro.so.zip
-2026-12-04 0a4e24b2 gearcoleco_libretro.so.zip
-2026-12-04 126c2c21 geargrafx_libretro.so.zip
-2026-12-04 6b4e8807 gearlynx_libretro.so.zip
-2026-12-04 84a93d46 gearsystem_libretro.so.zip
+2026-12-06 bb21a813 gearcoleco_libretro.so.zip
+2026-12-06 85402b43 geargrafx_libretro.so.zip
+2026-12-06 6ed8afc7 gearlynx_libretro.so.zip
+2026-12-06 7f4ab43b gearsystem_libretro.so.zip
 2026-11-25 2d073ba4 genesis_plus_gx_libretro.so.zip
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
