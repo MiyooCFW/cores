@@ -20,11 +20,11 @@
 2026-11-28 e24f131b freeintv_libretro.so.zip
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
 2026-11-27 2f8d5055 gambatte_libretro.so.zip
-2026-12-04 20397478 gearboy_libretro.so.zip
-2026-12-06 bb21a813 gearcoleco_libretro.so.zip
-2026-12-06 85402b43 geargrafx_libretro.so.zip
-2026-12-06 6ed8afc7 gearlynx_libretro.so.zip
-2026-12-06 7f4ab43b gearsystem_libretro.so.zip
+2026-12-07 fb4d3127 gearboy_libretro.so.zip
+2026-12-07 e441e57d gearcoleco_libretro.so.zip
+2026-12-07 3afbf543 geargrafx_libretro.so.zip
+2026-12-07 68c56d82 gearlynx_libretro.so.zip
+2026-12-07 29162878 gearsystem_libretro.so.zip
 2026-11-25 2d073ba4 genesis_plus_gx_libretro.so.zip
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
@@ -38,7 +38,7 @@
 2026-08-18 3f61588c lutro_libretro.so.zip
 2026-09-02 51b6fc34 mame2000_libretro.so.zip
 2026-11-23 af0ca985 mame2003_libretro.so.zip
-2026-12-03 7976a19f mame2003_plus_libretro.so.zip
+2026-12-07 0a021866 mame2003_plus_libretro.so.zip
 2026-11-27 3c48d999 mednafen_pce_fast_libretro.so.zip
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
@@ -47,7 +47,7 @@
 2026-07-23 f78890dc numero_libretro.so.zip
 2026-08-23 8117f5eb nxengine_libretro.so.zip
 2026-07-22 ae28836a o2em_libretro.so.zip
-2026-12-02 be5df0b9 pcsx_rearmed_libretro.so.zip
+2026-12-07 5c8b8bbd pcsx_rearmed_libretro.so.zip
 2026-10-31 c35e40c9 pd777_libretro.so.zip
 2026-08-24 1f4cf748 pocketcdg_libretro.so.zip
 2026-08-01 d3890262 pokemini_libretro.so.zip
