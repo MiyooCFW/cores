@@ -2,7 +2,7 @@
 2026-04-21 751343ca 81_libretro.so.zip
 2026-08-02 6b18c695 a5200_libretro.so.zip
 2026-07-25 d78ba54a amiarcadia_libretro.so.zip
-2026-11-28 ad7134ee atari800_libretro.so.zip
+2026-12-13 8e4893d3 atari800_libretro.so.zip
 2026-09-05 654edfb7 bk_libretro.so.zip
 2026-12-11 fa060df9 blastem_libretro.so.zip
 2026-11-25 dad42b39 bluemsx_libretro.so.zip
@@ -29,7 +29,7 @@
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
 2026-08-24 ceddd2c2 gong_libretro.so.zip
-2026-09-20 58c075d2 gpsp_libretro.so.zip
+2026-12-13 73b0aaa8 gpsp_libretro.so.zip
 2026-04-21 450f9092 gw_libretro.so.zip
 2026-04-21 602b227d handy_libretro.so.zip
 2026-07-25 1c34a61e jaxe_libretro.so.zip
@@ -38,7 +38,7 @@
 2026-12-09 bdad450a lutro_libretro.so.zip
 2026-09-02 51b6fc34 mame2000_libretro.so.zip
 2026-11-23 af0ca985 mame2003_libretro.so.zip
-2026-12-12 ad41dd0b mame2003_plus_libretro.so.zip
+2026-12-13 554abcc4 mame2003_plus_libretro.so.zip
 2026-11-27 3c48d999 mednafen_pce_fast_libretro.so.zip
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
@@ -46,7 +46,7 @@
 2026-12-04 186554cd mrboom_libretro.so.zip
 2026-07-23 f78890dc numero_libretro.so.zip
 2026-08-23 8117f5eb nxengine_libretro.so.zip
-2026-07-22 ae28836a o2em_libretro.so.zip
+2026-12-13 618d6356 o2em_libretro.so.zip
 2026-12-07 5c8b8bbd pcsx_rearmed_libretro.so.zip
 2026-10-31 c35e40c9 pd777_libretro.so.zip
 2026-08-24 1f4cf748 pocketcdg_libretro.so.zip
@@ -59,9 +59,9 @@
 2026-11-16 570d70f8 race_libretro.so.zip
 2026-07-22 3f80134f reminiscence_libretro.so.zip
 2026-04-21 307cbcc1 retro8_libretro.so.zip
-2026-12-12 aac2bec7 scummvm_libretro.so.zip
+2026-12-13 4ba40aa9 scummvm_libretro.so.zip
 2026-11-24 6a78e3e6 smsplus_libretro.so.zip
-2026-09-22 81d2aace snes9x2002_libretro.so.zip
+2026-12-13 b7bb706c snes9x2002_libretro.so.zip
 2026-09-26 f23a6097 snes9x2005_libretro.so.zip
 2026-09-05 ddcc1293 stella2014_libretro.so.zip
 2026-07-28 2d28f701 tamalibretro_libretro.so.zip
@@ -72,5 +72,5 @@
 2026-08-15 b22f6f5a vaporspec_libretro.so.zip
 2026-10-17 4a3fbdff vecx_libretro.so.zip
 2026-08-24 8cef6116 vemulator_libretro.so.zip
-2026-08-24 f95f0bf2 x1_libretro.so.zip
+2026-12-13 8e51f412 x1_libretro.so.zip
 2026-07-28 308a5aa4 xrick_libretro.so.zip
