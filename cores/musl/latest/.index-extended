@@ -6,7 +6,7 @@
 2026-09-05 654edfb7 bk_libretro.so.zip
 2026-12-11 fa060df9 blastem_libretro.so.zip
 2026-11-25 dad42b39 bluemsx_libretro.so.zip
-2026-12-15 9e795e7f cannonball_libretro.so.zip
+2026-12-16 29b15d41 cannonball_libretro.so.zip
 2026-12-09 97f7e416 cap32_libretro.so.zip
 2026-11-29 755cb487 chailove_libretro.so.zip
 2026-12-06 c918a07c clownmdemu_libretro.so.zip
@@ -17,7 +17,7 @@
 2026-11-22 5a3272b8 fceumm_libretro.so.zip
 2026-09-26 aeb95815 fmsx_libretro.so.zip
 2026-04-21 d8962799 freechaf_libretro.so.zip
-2026-11-28 e24f131b freeintv_libretro.so.zip
+2026-12-16 169b410e freeintv_libretro.so.zip
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
 2026-12-15 123aff97 gambatte_libretro.so.zip
 2026-12-15 c8bd8bc0 gearboy_libretro.so.zip
@@ -30,7 +30,7 @@
 2026-07-23 56c5cfba gme_libretro.so.zip
 2026-08-24 ceddd2c2 gong_libretro.so.zip
 2026-12-15 f3900a2b gpsp_libretro.so.zip
-2026-04-21 450f9092 gw_libretro.so.zip
+2026-12-16 4ebc2205 gw_libretro.so.zip
 2026-04-21 602b227d handy_libretro.so.zip
 2026-07-25 1c34a61e jaxe_libretro.so.zip
 2026-07-27 d6d3dbb6 jumpnbump_libretro.so.zip
@@ -38,7 +38,7 @@
 2026-12-09 bdad450a lutro_libretro.so.zip
 2026-09-02 51b6fc34 mame2000_libretro.so.zip
 2026-11-23 af0ca985 mame2003_libretro.so.zip
-2026-12-15 f57740cd mame2003_plus_libretro.so.zip
+2026-12-16 889ab299 mame2003_plus_libretro.so.zip
 2026-11-27 3c48d999 mednafen_pce_fast_libretro.so.zip
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
@@ -59,7 +59,7 @@
 2026-11-16 570d70f8 race_libretro.so.zip
 2026-07-22 3f80134f reminiscence_libretro.so.zip
 2026-04-21 307cbcc1 retro8_libretro.so.zip
-2026-12-15 4d290811 scummvm_libretro.so.zip
+2026-12-16 dd948f5a scummvm_libretro.so.zip
 2026-11-24 6a78e3e6 smsplus_libretro.so.zip
 2026-12-13 b7bb706c snes9x2002_libretro.so.zip
 2026-09-26 f23a6097 snes9x2005_libretro.so.zip
