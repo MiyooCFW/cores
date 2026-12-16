@@ -20,11 +20,11 @@
 2026-12-16 169b410e freeintv_libretro.so.zip
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
 2026-12-15 123aff97 gambatte_libretro.so.zip
-2026-12-15 c8bd8bc0 gearboy_libretro.so.zip
-2026-12-15 6994f7cb gearcoleco_libretro.so.zip
-2026-12-15 0a8435d5 geargrafx_libretro.so.zip
-2026-12-15 9b415359 gearlynx_libretro.so.zip
-2026-12-15 d7f1a349 gearsystem_libretro.so.zip
+2026-12-16 aaeb4628 gearboy_libretro.so.zip
+2026-12-16 4c2b7313 gearcoleco_libretro.so.zip
+2026-12-16 5cd166af geargrafx_libretro.so.zip
+2026-12-16 f52cc205 gearlynx_libretro.so.zip
+2026-12-16 9b0e69d9 gearsystem_libretro.so.zip
 2026-11-25 2d073ba4 genesis_plus_gx_libretro.so.zip
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
@@ -59,7 +59,7 @@
 2026-11-16 570d70f8 race_libretro.so.zip
 2026-07-22 3f80134f reminiscence_libretro.so.zip
 2026-04-21 307cbcc1 retro8_libretro.so.zip
-2026-12-16 dd948f5a scummvm_libretro.so.zip
+2026-12-16 3e4473c5 scummvm_libretro.so.zip
 2026-11-24 6a78e3e6 smsplus_libretro.so.zip
 2026-12-13 b7bb706c snes9x2002_libretro.so.zip
 2026-09-26 f23a6097 snes9x2005_libretro.so.zip
