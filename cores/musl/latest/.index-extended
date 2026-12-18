@@ -8,7 +8,7 @@
 2026-11-25 dad42b39 bluemsx_libretro.so.zip
 2026-12-16 29b15d41 cannonball_libretro.so.zip
 2026-12-09 97f7e416 cap32_libretro.so.zip
-2026-11-29 755cb487 chailove_libretro.so.zip
+2026-12-18 1b167270 chailove_libretro.so.zip
 2026-12-06 c918a07c clownmdemu_libretro.so.zip
 2026-10-30 de9b2dc4 dice_libretro.so.zip
 2026-09-03 15cd25b0 dinothawr_libretro.so.zip
@@ -19,12 +19,12 @@
 2026-04-21 d8962799 freechaf_libretro.so.zip
 2026-12-16 169b410e freeintv_libretro.so.zip
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
-2026-12-15 123aff97 gambatte_libretro.so.zip
-2026-12-17 e9c3ebe5 gearboy_libretro.so.zip
-2026-12-17 ff1a8bc7 gearcoleco_libretro.so.zip
-2026-12-17 ceba6087 geargrafx_libretro.so.zip
-2026-12-17 995750d0 gearlynx_libretro.so.zip
-2026-12-17 6fcd3314 gearsystem_libretro.so.zip
+2026-12-18 c7a24411 gambatte_libretro.so.zip
+2026-12-18 10eb9d65 gearboy_libretro.so.zip
+2026-12-18 bb60f7fc gearcoleco_libretro.so.zip
+2026-12-18 436e358c geargrafx_libretro.so.zip
+2026-12-18 93ebed51 gearlynx_libretro.so.zip
+2026-12-18 0c059ce1 gearsystem_libretro.so.zip
 2026-11-25 2d073ba4 genesis_plus_gx_libretro.so.zip
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
@@ -38,7 +38,7 @@
 2026-12-09 bdad450a lutro_libretro.so.zip
 2026-09-02 51b6fc34 mame2000_libretro.so.zip
 2026-11-23 af0ca985 mame2003_libretro.so.zip
-2026-12-17 82e0a0b1 mame2003_plus_libretro.so.zip
+2026-12-18 4de160fa mame2003_plus_libretro.so.zip
 2026-11-27 3c48d999 mednafen_pce_fast_libretro.so.zip
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
@@ -59,7 +59,7 @@
 2026-11-16 570d70f8 race_libretro.so.zip
 2026-07-22 3f80134f reminiscence_libretro.so.zip
 2026-04-21 307cbcc1 retro8_libretro.so.zip
-2026-12-17 c538ee77 scummvm_libretro.so.zip
+2026-12-18 6b07390b scummvm_libretro.so.zip
 2026-11-24 6a78e3e6 smsplus_libretro.so.zip
 2026-12-13 b7bb706c snes9x2002_libretro.so.zip
 2026-09-26 f23a6097 snes9x2005_libretro.so.zip
