@@ -6,7 +6,7 @@
 2026-09-05 654edfb7 bk_libretro.so.zip
 2026-12-11 fa060df9 blastem_libretro.so.zip
 2026-11-25 dad42b39 bluemsx_libretro.so.zip
-2026-12-16 29b15d41 cannonball_libretro.so.zip
+2026-12-20 945d07f9 cannonball_libretro.so.zip
 2026-12-09 97f7e416 cap32_libretro.so.zip
 2026-12-19 19ce6ae9 chailove_libretro.so.zip
 2026-12-06 c918a07c clownmdemu_libretro.so.zip
@@ -20,11 +20,11 @@
 2026-12-16 169b410e freeintv_libretro.so.zip
 2026-12-03 3ebc5ff2 fuse_libretro.so.zip
 2026-12-18 c7a24411 gambatte_libretro.so.zip
-2026-12-19 a86bc647 gearboy_libretro.so.zip
-2026-12-19 35043e74 gearcoleco_libretro.so.zip
-2026-12-19 04b54d8d geargrafx_libretro.so.zip
-2026-12-19 89d26b90 gearlynx_libretro.so.zip
-2026-12-19 ef4a7831 gearsystem_libretro.so.zip
+2026-12-20 966c474d gearboy_libretro.so.zip
+2026-12-20 4758963c gearcoleco_libretro.so.zip
+2026-12-20 61edb893 geargrafx_libretro.so.zip
+2026-12-20 887058e1 gearlynx_libretro.so.zip
+2026-12-20 2d00ad14 gearsystem_libretro.so.zip
 2026-11-25 2d073ba4 genesis_plus_gx_libretro.so.zip
 2026-07-28 dcdb129a genesis_plus_gx_wide_libretro.so.zip
 2026-07-23 56c5cfba gme_libretro.so.zip
@@ -38,7 +38,7 @@
 2026-12-09 bdad450a lutro_libretro.so.zip
 2026-09-02 51b6fc34 mame2000_libretro.so.zip
 2026-11-23 af0ca985 mame2003_libretro.so.zip
-2026-12-19 676f5736 mame2003_plus_libretro.so.zip
+2026-12-20 db05bf62 mame2003_plus_libretro.so.zip
 2026-11-27 3c48d999 mednafen_pce_fast_libretro.so.zip
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
@@ -59,7 +59,7 @@
 2026-11-16 570d70f8 race_libretro.so.zip
 2026-07-22 3f80134f reminiscence_libretro.so.zip
 2026-04-21 307cbcc1 retro8_libretro.so.zip
-2026-12-19 839a61e9 scummvm_libretro.so.zip
+2026-12-20 87f3a3b1 scummvm_libretro.so.zip
 2026-11-24 6a78e3e6 smsplus_libretro.so.zip
 2026-12-13 b7bb706c snes9x2002_libretro.so.zip
 2026-09-26 f23a6097 snes9x2005_libretro.so.zip
