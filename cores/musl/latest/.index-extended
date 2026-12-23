@@ -2,7 +2,7 @@
 2026-12-15 7d47af6c 81_libretro.so.zip
 2026-08-02 6b18c695 a5200_libretro.so.zip
 2026-07-25 d78ba54a amiarcadia_libretro.so.zip
-2026-12-21 116ac7b9 atari800_libretro.so.zip
+2026-12-23 ea842800 atari800_libretro.so.zip
 2026-09-05 654edfb7 bk_libretro.so.zip
 2026-12-11 fa060df9 blastem_libretro.so.zip
 2026-11-25 dad42b39 bluemsx_libretro.so.zip
@@ -38,7 +38,7 @@
 2026-12-09 bdad450a lutro_libretro.so.zip
 2026-09-02 51b6fc34 mame2000_libretro.so.zip
 2026-11-23 af0ca985 mame2003_libretro.so.zip
-2026-12-21 5ff259dc mame2003_plus_libretro.so.zip
+2026-12-23 bbe85d29 mame2003_plus_libretro.so.zip
 2026-11-27 3c48d999 mednafen_pce_fast_libretro.so.zip
 2026-10-10 433ffb91 mednafen_supergrafx_libretro.so.zip
 2026-08-01 685d2c9f mednafen_wswan_libretro.so.zip
@@ -52,14 +52,14 @@
 2026-08-24 1f4cf748 pocketcdg_libretro.so.zip
 2026-08-01 d3890262 pokemini_libretro.so.zip
 2026-06-04 64b0f359 potator_libretro.so.zip
-2026-11-22 8f95be6c prboom_libretro.so.zip
+2026-12-23 25d56e43 prboom_libretro.so.zip
 2026-08-23 cd580fbc prosystem_libretro.so.zip
 2026-12-15 2f1dd593 quasi88_libretro.so.zip
 2026-07-07 eec5caa5 quicknes_libretro.so.zip
 2026-11-16 570d70f8 race_libretro.so.zip
 2026-07-22 3f80134f reminiscence_libretro.so.zip
 2026-04-21 307cbcc1 retro8_libretro.so.zip
-2026-12-22 d2c995e6 scummvm_libretro.so.zip
+2026-12-23 c2d2f35b scummvm_libretro.so.zip
 2026-11-24 6a78e3e6 smsplus_libretro.so.zip
 2026-12-13 b7bb706c snes9x2002_libretro.so.zip
 2026-09-26 f23a6097 snes9x2005_libretro.so.zip
@@ -67,7 +67,7 @@
 2026-07-28 2d28f701 tamalibretro_libretro.so.zip
 2026-12-21 d97da920 theodore_libretro.so.zip
 2026-10-11 5cc9bf10 tia_libretro.so.zip
-2026-12-21 b0e8a49c tyrquake_libretro.so.zip
+2026-12-23 997f4c9a tyrquake_libretro.so.zip
 2026-08-24 97d60ebe uw8_libretro.so.zip
 2026-08-15 b22f6f5a vaporspec_libretro.so.zip
 2026-10-17 4a3fbdff vecx_libretro.so.zip
